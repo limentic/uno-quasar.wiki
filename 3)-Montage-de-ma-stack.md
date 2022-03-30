@@ -18,11 +18,11 @@ Quand à Koa, j’ai décidé d’utiliser son père... Express.
 Pourquoi ?
 Eh bien, parce que après des recherches, et des échanges avec [@csuire01](https://github.com/csuire01), j’ai vite compris que même en 2022, bah Express restait un mastodonte, mais surtout une solution valable avec ÉNORMEMENT de documentation. 
 
-Quand au reste tout est différent de ce que j’ai utilisé au paravant, excepté PostgreSQL, mais les SGBD, bien qu’ils ont leur différences sont finalement aujourd’hui presque tous identiques, mais je trouve que PostgreSQL reste quand même le plus versatile.
+Quand au reste tout est différent de ce que j’ai utilisé au paravant, excepté PostgreSQL, mais les SGBD, bien qu’ils ont leur différences sont finalement aujourd’hui presque tous identiques. Cependant je trouve que PostgreSQL reste encore le plus versatile.
 
 ### Où est le challenge dans ce projet ?
 
-Bon finalement, j’aurais pu le faire en Rust, ce back-end... JS, Express rien de neuf quoi ?
+Bon finalement, j’aurais pu le faire en Rust, ce back-end... JS, Express, rien de neuf quoi ?
 
 Encore une fois c’est un grand non (oui, désolé de vous décevoir) car dans ce projet, il y’a la dimension temps réel non négligeable _(comme exprimée auparavant avec Socket.io)_, et c’est pour cela que je vais utiliser Redis.
 
