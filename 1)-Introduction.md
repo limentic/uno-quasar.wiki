@@ -2,4 +2,4 @@
 
 ### Pourquoi JavaScript ?
 
-### Liste des technos.
+### Liste des technos utilisées
