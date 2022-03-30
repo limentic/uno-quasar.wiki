@@ -9,6 +9,7 @@ Pour plein de raisons, au travail, nous utilisons une stack, assez ancienne qui 
 Ce qui fait, que lorsque j’ai monté a nouveau une stack semblable, je me suis heurté à beaucoup de nouveautés !
 
 Déjà, Quasar est passé en version 2, et cela implique un passage à Vue 3. Les changements pourraient sembler mineurs entre la version 2 et la version 3 mais, c’est loin d’être le cas...
+
 Si ce n’était que cela, c’est toujours pas grand chose :thinking:
 
 Mais le gestionnaire de state, VueX, est maintenant déprécié, ce qui fait que je doit la aussi changer de store pour passer à Piñia. Qui est un peu le successeur spirituel de VueX, mais qui lui aussi change pas mal la donne.
