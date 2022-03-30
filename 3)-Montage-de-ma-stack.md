@@ -5,7 +5,7 @@ On pourrait donc ce dire, il à fait du facile, rien ne change par rapport à d�
 
 Sauf que non.
 
-Pour plein de raisons, au travail nous utilisons une stack, assez ancienne qui ne peut pas être mise à jour comme nous le voudrions.
+Pour plein de raisons, au travail, nous utilisons une stack, assez ancienne qui ne peut être mise à jour comme nous le voudrions.
 Ce qui fait, que lorsque j’ai monté a nouveau une stack semblable, je me suis heurté à beaucoup de nouveautés !
 
 Déjà, Quasar est passé en version 2, et cela implique un passage à Vue 3. Les changements pourraient sembler mineurs entre la version 2 et la version 3 mais, c’est loin d’être le cas...
