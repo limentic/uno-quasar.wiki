@@ -10,10 +10,12 @@ Le protocole HTTP est par définition un protocole _« requête -> réponse »
 Un WebSocket, permet une communication en temps réel entre un navigateur et un serveur. Le client envoie une requête HTTP pour « upgrade » la connexion en WebSocket, c’est le processus de _« handshaking »_, si le serveur est compatible, les deux parties sont connectées et peuvent s’envoyer des données.
 On passe donc d’un schéma _« requête -> réponse »_ à un schéma _« orienté évènement »_, car aussi bien le serveur, que le client peut envoyer des données.
 
-Socket.io est une librairie qui, utilise les WebSockets, pour permettre cette connexion temps-réel. Et oui, je dit bien **utiliser**, car Socket.io n’est **PAS** une librairie qui implémente bêtement ce protocole.
+Socket.io est une librairie qui, utilise les WebSockets, pour permettre cette connexion temps-réel.
+Et oui, je dit bien **utiliser**, car Socket.io n’est **PAS** une librairie qui implémente bêtement ce protocole.
 
-Alors pourquoi utiliser Socket.io et pas une autre librairie comme µWebSocket, et bien car Socket.io fait plus, bien plus.
-Il permet de savoir si une des deux parties s’est déconnecté (car ce n’est pas standard en WS), si les messages ont bien été reçus (idem, cela ne fait pas partie des specs de WS) et surtout il permet de faire du temps réel même si le navigateur du client ne supporte pas les WebSockets ! Ce qui est quand même très fort ! La librairie implémentes des « bidouillages » comme dit plus haut pour y arriver et faire passer la connexion en HTTP. 
+Alors pourquoi utiliser Socket.io et pas une autre librairie comme µWebSocket ? 
+
+Socket.io fait plus, bien plus, il permet de savoir si une des deux parties s’est déconnecté (car ce n’est pas standard en WS), si les messages ont bien été reçus (idem, cela ne fait pas partie des specs de WS) et surtout il permet de faire du temps réel même si le navigateur du client ne supporte pas les WebSockets ! Ce qui est quand même très fort ! La librairie implémentes des « bidouillages » comme dit plus haut pour y arriver et faire passer la connexion en HTTP. 
 Ce qui peut être très pratique si les WS, se retrouvent bloqués par un proxy par exemple.
 
 De plus, le projet est stable et est en développement depuis 8 ans, tout ces éléments m’ont poussé à utiliser Socket.io.
