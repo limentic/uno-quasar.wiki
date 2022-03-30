@@ -15,7 +15,7 @@ Et oui, je dit bien **utiliser**, car Socket.io n’est **PAS** une librairie qu
 
 Alors pourquoi utiliser Socket.io et pas une autre librairie comme µWebSocket ? 
 
-Socket.io fait plus, bien plus, il permet de savoir si une des deux parties s’est déconnecté (car ce n’est pas standard en WS), si les messages ont bien été reçus (idem, cela ne fait pas partie des specs de WS) et surtout il permet de faire du temps réel même si le navigateur du client ne supporte pas les WebSockets ! Ce qui est quand même très fort ! La librairie implémentes des « bidouillages » comme dit plus haut pour y arriver et faire passer la connexion en HTTP. 
+Socket.io fait plus, bien plus, il permet de savoir si une des deux parties s’est déconnecté _(car ce n’est pas standard en WS)_, si les messages ont bien été reçus _(idem, cela ne fait pas partie des specs de WS)_ et surtout il permet de faire du temps réel même si le navigateur du client ne supporte pas les WebSockets ! Ce qui est quand même très fort ! La librairie implémentes des « bidouillages » comme dit plus haut pour y arriver et faire passer la connexion en HTTP. 
 Ce qui peut être très pratique si les WS, se retrouvent bloqués par un proxy par exemple.
 
 De plus, le projet est stable et est en développement depuis 8 ans, tout ces éléments m’ont poussé à utiliser Socket.io.
