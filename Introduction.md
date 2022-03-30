@@ -1,5 +1,3 @@
-# Introduction
-
 ### Pourquoi un Uno ?
 
 ### Pourquoi JavaScript ?
