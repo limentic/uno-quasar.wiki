@@ -31,7 +31,7 @@ Encore une fois c’est un grand non (oui, désolé de vous décevoir) car dans 
 Non Redis, pas Régis :man_facepalming:
 
 Redis, est une base de donnée clé-valeur, qui à pour but d’être extrêmement rapide, elle n’est pas prévue pour stocker des données à long terme _(bien qu’on puisse même si c’est pas l’objectif)_.
-Cela est très intéressant pour notre projet de jeu, car les données vont être simple _(état du jeu de carte, mains des joueurs, score)_ mais on à besoin d’avoir accès instantanément.
+Cela est très intéressant pour notre jeu, car même si les données vont être simple _(état du jeu de carte, mains des joueurs, score)_ on à besoin d'un accès instantané pour ne pas ralentir le jeu.
 
 Même si oui PostgreSQL, pourrait peut être ressortir les données assez vite, ce n’est clairement pas son but à lui non plus, et le paradigme « base de donnée relationnel » ici serait trop lourd, trop contraignant.
 
