@@ -16,3 +16,4 @@ Ici vous retrouverez tout le cheminement de celui-ci :
 ### [Montage de ma stack](https://github.com/limentic/uno-quasar/wiki/3\)-Montage-de-ma-stack)
 - [Cela change t'il vraiment de ce que j'utilise au travail ?](https://github.com/limentic/uno-quasar/wiki/3\)-Montage-de-ma-stack#cela-change-til-vraiment-de-ce-que-jutilise-au-travail-)
 - [Où est le challenge dans ce projet ?](https://github.com/limentic/uno-quasar/wiki/3\)-Montage-de-ma-stack#où-est-le-challenge-dans-ce-projet-)
+- [Régis ?](https://github.com/limentic/uno-quasar/wiki/3)-Montage-de-ma-stack#r%C3%A9gis-)
