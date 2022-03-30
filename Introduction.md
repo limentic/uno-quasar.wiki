@@ -2,6 +2,6 @@
 
 ### Pourquoi un Uno ?
 
-### Fabrication d'un tchat
+### Pourquoi JavaScript ?
 
-### Montage de ma stack
+### Liste des technos.
