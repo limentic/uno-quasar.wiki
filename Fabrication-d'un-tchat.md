@@ -1,5 +1,3 @@
-# Fabrication d'un tchat
-
 ### Pourquoi faire un tchat
 
 ### Pourquoi socket.io
