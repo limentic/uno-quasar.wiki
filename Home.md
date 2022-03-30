@@ -1,1 +1,18 @@
-Test
+# Bienvenue sur le wiki de mon projet tutoré !
+
+Ici vous retrouverez tout le cheminement de celui-ci :
+
+### [Introduction](https://github.com/limentic/uno-quasar/wiki/1\)-Introduction)
+- [Pourquoi un Uno ?](https://github.com/limentic/uno-quasar/wiki/1\)-Introduction#pourquoi-un-uno-)
+- [Pourquoi JavaScript ?](https://github.com/limentic/uno-quasar/wiki/1\)-Introduction#pourquoi-javascript-)
+- [Liste des technos utilisées](https://github.com/limentic/uno-quasar/wiki/1\)-Introduction#liste-des-technos-utilisées)
+
+### [Fabrication d'un tchat](https://github.com/limentic/uno-quasar/wiki/2\)-Fabrication-d'un-tchat)
+- [Pourquoi faire un tchat ?](https://github.com/limentic/uno-quasar/wiki/2\)-Fabrication-d'un-tchat#pourquoi-faire-un-tchat-)
+- [Pourquoi socket.io ?](https://github.com/limentic/uno-quasar/wiki/2\)-Fabrication-d'un-tchat#pourquoi-socketio-)
+- [Ce que ça m'a appris ?](https://github.com/limentic/uno-quasar/wiki/2\)-Fabrication-d'un-tchat#ce-que-ça-ma-appris-)
+- [Code](https://github.com/limentic/uno-quasar/wiki/2\)-Fabrication-d'un-tchat#code)
+
+### [Montage de ma stack](https://github.com/limentic/uno-quasar/wiki/3\)-Montage-de-ma-stack)
+- [Cela change t'il vraiment de ce que j'utilise au travail ?](https://github.com/limentic/uno-quasar/wiki/3\)-Montage-de-ma-stack#cela-change-til-vraiment-de-ce-que-jutilise-au-travail-)
+- [Où est le challenge dans ce projet ?](https://github.com/limentic/uno-quasar/wiki/3\)-Montage-de-ma-stack#où-est-le-challenge-dans-ce-projet-)
