@@ -22,3 +22,9 @@ Ici vous retrouverez tout le cheminement de celui-ci :
 
 ### Tableau de compétences
 
+| Compétences visées | Connaissances | Savoirs |
+|---|---|---|
+| Redis | Base de donnée clé-valeur | Découverte & Mise en place d'une base de donnée, clé-valeur, pour du stockage de données en temps réel. |
+| Socket.io | Librairie WebSocket | Découverte & Mise en place d'une solution de communication orientée évènement pour navigateur, basée sur la technologie des WebSockets. |
+| Express | API Rest | Découverte & Mise en place d'un serveur back-end avec son API. |
+| Piñia | Gestion des states coté client | Suite à la dépréciation de VueX, l'utilisation d'un autre store est mandataire. |
