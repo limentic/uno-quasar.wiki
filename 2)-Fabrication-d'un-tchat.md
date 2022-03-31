@@ -65,7 +65,7 @@ io.on('connection', (socket) => {
     })
 })
 
-// On démarre Express.
+// On démarre Express
 server.listen(3000, () => {
     console.log('listening on *:3000')
 })
