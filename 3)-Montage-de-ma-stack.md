@@ -1,7 +1,7 @@
 ### Cela change t'il vraiment de ce que j'utilise au travail ?
 
 Il est vrai que j’utilise au travail, Quasar (donc Vue), ainsi que Koa qui est un fils d’Express.
-On pourrait donc ce dire, il à fait du facile, rien ne change par rapport à d’habitude pour lui, il est en terrain connu.
+On pourrait donc ce dire, _« il à fait du facile, rien ne change par rapport à d’habitude, il est en terrain connu. »_
 
 Sauf que non.
 
@@ -12,13 +12,14 @@ Déjà, Quasar est passé en version 2, et cela implique un passage à Vue 3. Le
 
 Si ce n’était que cela, c’est toujours pas grand chose :thinking:
 
-Mais le gestionnaire de state, VueX, est maintenant déprécié, ce qui fait que je doit la aussi changer de store pour passer à Piñia. Qui est un peu le successeur spirituel de VueX, mais qui lui aussi change pas mal la donne.
+Mais le gestionnaire de state, VueX, est maintenant déprécié ce qui fait que je doit la aussi changer de store pour passer à Piñia. Il est un peu le successeur spirituel de VueX, mais lui aussi change pas mal la donne.
 
 Quand à Koa, j’ai décidé d’utiliser son père... Express.
 Pourquoi ?
-Eh bien, parce que après des recherches, et des échanges avec [@csuire01](https://github.com/csuire01), j’ai vite compris que même en 2022, bah Express restait un mastodonte, mais surtout une solution valable avec ÉNORMEMENT de documentation. 
+Eh bien, parce qu'après quelques recherches j’ai vite compris que même en 2022, Express restait un mastodonte, mais surtout une solution valable avec ÉNORMÉMENT de documentation. 
 
-Quand au reste tout est différent de ce que j’ai utilisé au paravant, excepté PostgreSQL, mais les SGBD, bien qu’ils ont leur différences sont finalement aujourd’hui presque tous identiques. Cependant je trouve que PostgreSQL reste encore le plus versatile.
+Quand au reste tout est différent de ce que j’ai utilisé au paravant, excepté PostgreSQL, mais les SGBD, bien qu’ils ont leur différences sont finalement aujourd’hui presque tous identiques. 
+Cependant je trouve que PostgreSQL reste encore le plus versatile.
 
 ### Où est le challenge dans ce projet ?
 
