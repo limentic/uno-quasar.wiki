@@ -84,5 +84,5 @@ Les navigateurs vont alors changer le message « En attente de x / 3 joueurs » 
 
 Les navigateurs vont alors mettre un compte à rebours, et au bout de 10 secondes les joueurs seront redirigés sur la page `/game`.
 
-### Démonstration :
+### Démonstration
 [![Youtube video showing the uno demo](https://img.youtube.com/vi/7GuIC9t0EE4/0.jpg)](https://www.youtube.com/watch?v=7GuIC9t0EE4)
