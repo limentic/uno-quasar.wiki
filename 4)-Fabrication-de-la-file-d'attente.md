@@ -54,7 +54,7 @@ et emet sur la route `joinGame` un payload comme celui-ci :
 Cela va permettre au serveur d'enregistrer dans Redis le joueur dans la liste des joueurs et dans la bonne partie.
 
 Le serveur va également émettre sur la route de la partie un objet comme celui-ci :
-```json
+```jsonc
 {
   "action": "PLAYER_CONNECTED",
   // Ici c'est le type d'evenement emis
@@ -85,6 +85,4 @@ Les navigateurs vont alors changer le message « En attente de x / 3 joueurs » 
 Les navigateurs vont alors mettre un compte à rebours, et au bout de 10 secondes les joueurs seront redirigés sur la page `/game`.
 
 ### Démonstration :
-<iframe id="ytplayer" type="text/html" width="640" height="360"
-  src="http://www.youtube.com/embed/7GuIC9t0EE4?autoplay=0&origin=https://github.com/limentic/uno-quasar/wiki/"
-  frameborder="0"/>
+[![Youtube video showing the uno demo](https://img.youtube.com/vi/7GuIC9t0EE4/0.jpg)](https://www.youtube.com/watch?v=7GuIC9t0EE4)
