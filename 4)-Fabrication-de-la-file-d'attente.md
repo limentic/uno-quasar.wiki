@@ -16,8 +16,8 @@ Pourquoi ? Tout simplement car sur un projet comme celui-ci, l'utilisateur est a
 
 ### Schéma de connexion
 
-![logigramme sur la connexion](assets/4/logigramme-connexion-light.png#gh-light-mode-only)
-![logigramme sur la connexion](assets/4/logigramme-connexion-dark.png#gh-dark-mode-only)
+![logigramme sur la connexion](https://raw.githubusercontent.com/wiki/limentic/uno-quasar/assets/4/logigramme-connexion-light.png#gh-light-mode-only)
+![logigramme sur la connexion](https://raw.githubusercontent.com/wiki/limentic/uno-quasar/assets/4/logigramme-connexion-dark.png#gh-dark-mode-only)
 
 ### Structure du back-end
 
