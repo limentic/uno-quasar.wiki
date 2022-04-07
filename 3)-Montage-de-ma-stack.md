@@ -16,7 +16,7 @@ Mais le gestionnaire de state, VueX, est maintenant déprécié ce qui fait que 
 
 Quand à Koa, j’ai décidé d’utiliser son père... Express.
 Pourquoi ?
-Eh bien, parce qu'après quelques recherches j’ai vite compris que même en 2022, Express restait un mastodonte, mais surtout une solution valable avec ÉNORMÉMENT de documentation. 
+Eh bien, parce qu'après quelques recherches j’ai vite compris que même en 2022, Express restait un mastodonte, mais surtout une solution valable avec **ÉNORMÉMENT** de documentation. 
 
 Quand au reste tout est différent de ce que j’ai utilisé au paravant, excepté PostgreSQL, mais les SGBD, bien qu’ils ont leur différences sont finalement aujourd’hui presque tous identiques. 
 Cependant je trouve que PostgreSQL reste encore le plus versatile.
