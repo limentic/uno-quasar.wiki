@@ -18,6 +18,13 @@ Ici vous retrouverez tout le cheminement de celui-ci :
 - [Où est le challenge dans ce projet ?](https://github.com/limentic/uno-quasar/wiki/3\)-Montage-de-ma-stack#où-est-le-challenge-dans-ce-projet-)
 - [Régis ?](https://github.com/limentic/uno-quasar/wiki/3\)-Montage-de-ma-stack#r%C3%A9gis-)
 
+### [Fabrication de la file d'attente](https://github.com/limentic/uno-quasar/wiki/4\)-Fabrication-de-la-file-d'attente)
+- [Un véritable défi...](https://github.com/limentic/uno-quasar/wiki/4\)-Fabrication-de-la-file-d'attente#un-v%C3%A9ritable-d%C3%A9fi)
+- [Modèle MVC](https://github.com/limentic/uno-quasar/wiki/4\)-Fabrication-de-la-file-d'attente#mod%C3%A8le-mvc)
+- [Schéma de connexion](https://github.com/limentic/uno-quasar/wiki/4\)-Fabrication-de-la-file-d'attente#sch%C3%A9ma-de-connexion)
+- [Structure du back-end](https://github.com/limentic/uno-quasar/wiki/4\)-Fabrication-de-la-file-d'attente#structure-du-back-end)
+- [Démonstration](https://github.com/limentic/uno-quasar/wiki/4\)-Fabrication-de-la-file-d'attente#d%C3%A9monstration)
+
 ***
 
 ### Tableau de compétences
